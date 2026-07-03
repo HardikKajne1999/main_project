@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>main_project</title>
+    <!-- remixicons cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+    <!-- <style> 
+      *{
+        border: 2px solid red;
+      }
+    </style> -->
+  </head>
+  <body>
+    <section class="p-4 max-w-full md:min-h-screen h-full "> 
+
+      <div class="container rounded-2xl max-w-7xl mx-auto bg-amber-50 min-h-screen overflow-hidden shadow-2xl">
+
+      
+      <header class="max-w-7xl py-4  px-6 mx-auto bg-blue-700 text-white flex flex-col md:flex-row justify-between items-center">
+        <!-- left side -->
+        <div class="flex  gap-2 items-center flex-col md:flex-row text-center md:text-left ">
+          <div class="bg-[url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGh1bWFufGVufDB8fDB8fHww')] w-20 h-20 bg-cover bg-top rounded-[50%] border-3 border-white">
+            
+
+          </div>
+          <div class="flex flex-col gap-2">
+            <h1 class="text-xl md:text-2xl underline">Chloe Epelbaum</h1>
+            <p class="text-sm font-bold md:text-lg">IB Diploma Class of 2015 (Grade 12)</p>
+          </div>
+        </div>
+        <!-- right side -->
+        <div class="flex flex-col-reverse md:flex-col">
+          <div class="text-center md:text-right">
+            <i class="ri-edit-2-line text-2xl cursor-pointer" title="Edit"></i>
+            <i class="ri-more-2-fill text-2xl cursor-pointer ml-4" title="More"></i>
+          </div>
+          <div>
+            <i class="ri-key-fill text-2xl text-amber-300 shadow-2xl"></i>
+            <span class=" ml-2 border-b border-white">000018-598</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- Tabs -->
+        <nav class="flex border-b border-gray-300 bg-gray-100 flex-wrap">
+          <button class="tab-btn px-6 py-3 textsm font-medium border-b-2 border-blue-600 text-blue-600 bg-white" data-tab="personal">Personal Details</button>
+          
+          <button class="tab-btn px-6 py-3 textsm font-medium  text-gray-600 hover:bg-gray-200" data-tab="passport">Passport Details</button>
+          
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="education">Education</button>
+
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="travel&immigration">Travel & Immigration</button>
+
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="referee">Referee Details</button>
+          
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="work">Work Details</button>
+
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="documents">Documents</button>
+        </nav>
+
+        <!-- Tab Content -->
+        <div class="p-6">
+        
+          <!-- Personal Details -->
+          <div id="personal" class="tab-content space-y-4">
+            <h2 class="text-xl font-semibold mb-4 text-blue-400">Personal Details</h2>
+            <!-- Top div -->
+            <div class="grid space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
+              <div>
+                <p class="text-gray-500 text-sm">First Name</p>
+                <p>Chloe</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Middle Name</p>
+                <p>Brandan</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Last Name</p>
+                <p>Epelbaum</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Email id</p>
+                <p>fake@email.com</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Mobile</p>
+                <p>9172730000</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Date of Birth</p>
+                <p>10/10/2000</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Gender</p>
+                <p>Female</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Nationality</p>
+                <p>American</p>
+              </div>           
+              
+              <div>
+                <p class="text-gray-500 text-sm">Country of Birth</p>
+                <p>USA</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Native Language</p>
+                <p>Spanish</p>
+              </div>
+              
+            </div>
+            <!-- Permanent Address  -->
+            <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">           
+              <h3 class="font-medium text-blue-400 col-span-full">Permanent Address:</h3>
+              <div>
+                <p class="text-gray-500 text-sm">Address Line 1:</p>
+                <p>Sector-3,Near Indian Oil Station</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Address Line 2:</p>
+                <p>Bareilly, Uttar Pradesh</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Post code:</p>
+                <p>123456</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">State/Territory:</p>
+                <p>Uttar Pradesh</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">City:</p>
+                <p>Bareilly</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Country:</p>
+                <p>India</p>
+              </div>
+            </div>
+            <!-- Current Address -->
+            <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
+              <h3 class="font-medium text-blue-400 col-span-full">Current Address:</h3>
+              <div>
+                <p class="text-gray-500 text-sm">Address Line 1:</p>
+                <p>Sector-3,Near Indian Oil Station</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Address Line 2:</p>
+                <p>Bareilly, Uttar Pradesh</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Post code:</p>
+                <p>123456</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">State/Territory:</p>
+                <p>Uttar Pradesh</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">City:</p>
+                <p>Bareilly</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Country:</p>
+                <p>India</p>
+              </div>
+            
+            </div>  
+            <!-- Emergency -->
+            <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
+              <h3 class="font-medium text-blue-400 col-span-full">Emergency Contact:</h3>
+              <div>
+                <p class="text-gray-500 text-sm">Contact Name:</p>
+                <p>Brandan Epelbaum</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Contact Phone:</p>
+                <p>9876543210</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Contact Email:</p>
+                <p>fakemail@email.com</p>
+              </div>
+              <div>
+                <p class="text-gray-500 text-sm">Relationship:</p>
+                <p>Father</p>
+              </div>
+            </div>
+          <!-- End of Personal Details -->
+          </div>
+
+          <!-- Passport Details -->
+          <div id="passport" class="tab-content hidden">
+            <h2 class="text-xl font-semibold mb-4 text-blue-400">Passport Details</h2>
+
+            <div class="grid space-y-4 shadow-md bg-slate-100 px-4 py-6 rounded-xl   sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
+              <div>
+                <p class="text-gray-500 text-sm">Passport Number</p>
+                <p>1234567890</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Passport Type</p>
+                <p>Official</p>
+              </div>
+
+              
+              <div>
+                <p class="text-gray-500 text-sm">Issue Date</p>
+                <p>03/03/2009</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Expiry Date</p>
+                <p>01/01/2020</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Issuing authority</p>
+                <p>Ministry of External Affairs, Republic of India</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Country of issue</p>
+                <p>India</p>
+              </div>
+              
+            </div>
+
+          </div>
+
+          <!-- Education -->
+          <div id="education" class="tab-content hidden">
+            <h2 class="text-xl font-semibold mb-4 text-blue-400">Education</h2>
+            <div class="space-y-4">
+              <!-- Academic history  -->
+              <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">           
+                <h3 class="font-medium text-blue-400 col-span-full">Academic history:</h3>
+                <div>
+                  <p class="text-gray-500 text-sm">Institution:</p>
+                  <p>Delhi Technical University</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Level of Study:</p>
+                  <p>Post Graduation</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Course:</p>
+                  <p>Bachelors of Computer Science</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Start date:</p>
+                  <p>01/01/2000</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">End date:</p>
+                  <p>12/04/2006</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Study Mode:</p>
+                  <p>Full Time</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Grading Score:</p>
+                  <p>CGPA</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Country:</p>
+                  <p>India</p>
+                </div>
+              </div>
+              <!-- Academic Interests -->
+              <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
+                <h3 class="font-medium text-blue-400 col-span-full">Academic Interests:</h3>              
+                <div>
+                  <p class="text-gray-500 text-sm">Level of Study:</p>
+                  <p>Undergraduate</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Discipline:</p>
+                  <p>Spanish</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Programme:</p>
+                  <p>SAT</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Start Date:</p>
+                  <p>10/10/2010</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Location:</p>
+                  <p>India</p>
+                </div>
+              
+              </div>  
+              <!-- Standardised Exams -->
+              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl ">
+                <h3 class="font-medium text-blue-400 col-span-full">Standardised Exams:</h3>
+                <div>
+                  <p class="text-gray-500 text-sm">Have you appeared for any English language test in the last two years?</p>
+                  <p>Yes</p>
+                </div>
+                <div>
+                  <p class="text-gray-500 text-sm">Have you appeared for any other test (Example GRE, GMAT and SAT)?</p>
+                  <p>Yes</p>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+
+          <!-- Travel & Immigration -->
+          <div id="travel&immigration" class="tab-content hidden">
+            <h2 class="text-xl font-semibold mb-4 text-blue-400">Travel & Immigration</h2>
+            <div class="space-y-4">
+              <!-- Travel history  -->
+              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl ">           
+                <h3 class="font-medium text-blue-400 col-span-full">Travel history:</h3>
+                <div>
+                  <p class="text-gray-500 text-sm">Has this student applied for permission to remain in any of the following countries in the past ten years?</p>
+                  <p>Yes</p>
+                </div>
+                
+              </div>
+              <!-- Immigration history -->
+              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl">
+                <h3 class="font-medium text-blue-400 col-span-full">Immigration history:</h3>              
+                
+                <div>
+                  <p class="text-gray-500 text-sm">Does this student need a visa to stay in any of the following countries? Please tick all that apply?</p>
+                  <p>No</p>
+                </div>
+                
+                
+              </div>  
+              <!-- Visa rejection -->
+              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl ">
+                <h3 class="font-medium text-blue-400 col-span-full">Visa rejection:</h3>                
+                <div>
+                  <p class="text-gray-500 text-sm">Has this student ever been refused a visa to any country?</p>
+                  <p>Yes</p>
+                </div>
+                
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Referee Details -->
+          <div id="referee" class="tab-content hidden">
+            <h2 class="text-xl font-semibold mb-4 text-blue-400">Referee Details</h2>
+            
+            <div class="grid space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
+              <div>
+                <p class="text-gray-500 text-sm">Referee Name:</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Position:</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Referee email:</p>
+                <p>SampleData</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Referee Phone:</p>
+                <p>SampleData@email.com</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Relationship with Referee:</p>
+                <p>SampleData</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">How long have you known the applicant?</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Institution name:</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Institution address:/p>
+                <p>SampleData</p>
+              </div>           
+                           
+            </div>
+            
+          </div>
+
+          <!-- Work Details -->
+          <div id="work" class="tab-content hidden">
+            <h2 class="text-xl font-semibold mb-4 text-blue-400">Work Details</h2>
+            
+            <div class="grid space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
+              <div>
+                <p class="text-gray-500 text-sm">Job Title:</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Organisation:</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Organisation Address:</p>
+                <p>SampleData</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Organisation Phone:</p>
+                <p>SampleData@email.com</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">Start date:</p>
+                <p>SampleData</p>
+              </div>
+              
+              <div>
+                <p class="text-gray-500 text-sm">End date:</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Institution name:</p>
+                <p>SampleData</p>
+              </div>
+
+              <div>
+                <p class="text-gray-500 text-sm">Institution address:/p>
+                <p>SampleData</p>
+              </div>           
+                           
+            </div>
+
+          </div>
+
+          <!-- Documents -->
+          <div id="documents" class="tab-content hidden">
+            <h2 class="text-xl font-semibold mb-4 text-blue-400">Documents</h2>
+              <div class="space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  max-w-300">
+                <h3 class="col-span-full">Uploaded documents:</h3>
+                <div class="bg-red-300 w-full flex justify-between items-center p-1 md:px-4 md:py-2 text-sm md:text-md">
+                  <p>Document Name:</p>
+                  <p>Document Type:</p>
+                  <p>Document Number:</p>
+                  <button>Action</button>
+                </div>
+              </div>
+          </div>
+            
+
+        </div>
+      </main>
+
+      </div> 
+      <!-- End of container -->
+    </section>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
