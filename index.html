@@ -7,19 +7,15 @@
     <title>main_project</title>
     <!-- remixicons cdn -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
-    <!-- <style> 
-      *{
-        border: 2px solid red;
-      }
-    </style> -->
+    
   </head>
   <body>
     <section class="p-4 max-w-full md:min-h-screen h-full "> 
 
-      <div class="container rounded-2xl max-w-7xl mx-auto bg-amber-50 min-h-screen overflow-hidden shadow-2xl">
+      <div class="container rounded-2xl max-w-8xl mx-auto pb-5 bg-amber-50 min-h-screen overflow-hidden shadow-2xl">
 
       
-      <header class="max-w-7xl py-4  px-6 mx-auto bg-blue-700 text-white flex flex-col md:flex-row justify-between items-center">
+      <header class="max-w-8xl py-4  px-6 mx-auto bg-blue-700 text-white flex flex-col md:flex-row justify-between items-center">
         <!-- left side -->
         <div class="flex  gap-2 items-center flex-col md:flex-row text-center md:text-left ">
           <div class="bg-[url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGh1bWFufGVufDB8fDB8fHww')] w-20 h-20 bg-cover bg-top rounded-[50%] border-3 border-white">
@@ -47,429 +43,1191 @@
       <main>
         <!-- Tabs -->
         <nav class="flex border-b border-gray-300 bg-gray-100 flex-wrap">
-          <button class="tab-btn px-6 py-3 textsm font-medium border-b-2 border-blue-600 text-blue-600 bg-white" data-tab="personal">Personal Details</button>
+          <button class="tab-btn px-6 py-3 textsm font-medium border-b-2 border-blue-700 text-blue-700 bg-white text-[20px]" data-tab="personal">Personal Details</button>
           
-          <button class="tab-btn px-6 py-3 textsm font-medium  text-gray-600 hover:bg-gray-200" data-tab="passport">Passport Details</button>
+          <button class="tab-btn px-6 py-3 textsm font-medium  text-gray-600 hover:bg-gray-200 text-[20px]" data-tab="passport">Passport Details</button>
           
-          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="education">Education</button>
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200 text-[20px]" data-tab="education">Education</button>
 
-          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="travel&immigration">Travel & Immigration</button>
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200 text-[20px]" data-tab="travel&immigration">Travel & Immigration</button>
 
-          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="referee">Referee Details</button>
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200 text-[20px]" data-tab="referee">Referee Details</button>
           
-          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="work">Work Details</button>
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200 text-[20px]" data-tab="work">Work Details</button>
 
-          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200" data-tab="documents">Documents</button>
+          <button class="tab-btn px-6 py-3 text-sm font-medium text-gray-600 hover:bg-gray-200 text-[20px]" data-tab="documents">Documents</button>
         </nav>
 
         <!-- Tab Content -->
         <div class="p-6">
         
-          <!-- Personal Details -->
-          <div id="personal" class="tab-content space-y-4">
-            <h2 class="text-xl font-semibold mb-4 text-blue-400">Personal Details</h2>
-            <!-- Top div -->
-            <div class="grid space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
-              <div>
-                <p class="text-gray-500 text-sm">First Name</p>
-                <p>Chloe</p>
-              </div>
+          
+        <!-- Personal Details -->
+        <div id="personal" class="tab-content">
 
-              <div>
-                <p class="text-gray-500 text-sm">Middle Name</p>
-                <p>Brandan</p>
-              </div>
+            <h2 class="text-2xl font-semibold text-blue-700 mb-6">
+                Personal Details
+            </h2>
 
-              <div>
-                <p class="text-gray-500 text-sm">Last Name</p>
-                <p>Epelbaum</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Email id</p>
-                <p>fake@email.com</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Mobile</p>
-                <p>9172730000</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Date of Birth</p>
-                <p>10/10/2000</p>
-              </div>
+            <!-- PERSONAL INFORMATION -->
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden mb-8">
 
-              <div>
-                <p class="text-gray-500 text-sm">Gender</p>
-                <p>Female</p>
-              </div>
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Personal Information
+                </h3>
 
-              <div>
-                <p class="text-gray-500 text-sm">Nationality</p>
-                <p>American</p>
-              </div>           
-              
-              <div>
-                <p class="text-gray-500 text-sm">Country of Birth</p>
-                <p>USA</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Native Language</p>
-                <p>Spanish</p>
-              </div>
-              
-            </div>
-            <!-- Permanent Address  -->
-            <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">           
-              <h3 class="font-medium text-blue-400 col-span-full">Permanent Address:</h3>
-              <div>
-                <p class="text-gray-500 text-sm">Address Line 1:</p>
-                <p>Sector-3,Near Indian Oil Station</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Address Line 2:</p>
-                <p>Bareilly, Uttar Pradesh</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Post code:</p>
-                <p>123456</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">State/Territory:</p>
-                <p>Uttar Pradesh</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">City:</p>
-                <p>Bareilly</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Country:</p>
-                <p>India</p>
-              </div>
-            </div>
-            <!-- Current Address -->
-            <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
-              <h3 class="font-medium text-blue-400 col-span-full">Current Address:</h3>
-              <div>
-                <p class="text-gray-500 text-sm">Address Line 1:</p>
-                <p>Sector-3,Near Indian Oil Station</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Address Line 2:</p>
-                <p>Bareilly, Uttar Pradesh</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Post code:</p>
-                <p>123456</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">State/Territory:</p>
-                <p>Uttar Pradesh</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">City:</p>
-                <p>Bareilly</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Country:</p>
-                <p>India</p>
-              </div>
-            
-            </div>  
-            <!-- Emergency -->
-            <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
-              <h3 class="font-medium text-blue-400 col-span-full">Emergency Contact:</h3>
-              <div>
-                <p class="text-gray-500 text-sm">Contact Name:</p>
-                <p>Brandan Epelbaum</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Contact Phone:</p>
-                <p>9876543210</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Contact Email:</p>
-                <p>fakemail@email.com</p>
-              </div>
-              <div>
-                <p class="text-gray-500 text-sm">Relationship:</p>
-                <p>Father</p>
-              </div>
-            </div>
-          <!-- End of Personal Details -->
-          </div>
+                <table class="w-full border-collapse">
 
-          <!-- Passport Details -->
-          <div id="passport" class="tab-content hidden">
-            <h2 class="text-xl font-semibold mb-4 text-blue-400">Passport Details</h2>
+                    <tbody>
 
-            <div class="grid space-y-4 shadow-md bg-slate-100 px-4 py-6 rounded-xl   sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
-              <div>
-                <p class="text-gray-500 text-sm">Passport Number</p>
-                <p>1234567890</p>
-              </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                First Name
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                Chloe
+                            </td>
+                        </tr>
 
-              <div>
-                <p class="text-gray-500 text-sm">Passport Type</p>
-                <p>Official</p>
-              </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Middle Name
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                Brandan
+                            </td>
+                        </tr>
 
-              
-              <div>
-                <p class="text-gray-500 text-sm">Issue Date</p>
-                <p>03/03/2009</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Expiry Date</p>
-                <p>01/01/2020</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Issuing authority</p>
-                <p>Ministry of External Affairs, Republic of India</p>
-              </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Last Name
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                Epelbaum
+                            </td>
+                        </tr>
 
-              <div>
-                <p class="text-gray-500 text-sm">Country of issue</p>
-                <p>India</p>
-              </div>
-              
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Email
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                fake@email.com
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Mobile Number
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                9172730000
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Date of Birth
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                10/10/2000
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Gender
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                Female
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Nationality
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                American
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Country of Birth
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                USA
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Native Language
+                            </th>
+                            <td class="px-5 py-3 bg-white">
+                                Spanish
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
             </div>
 
-          </div>
+            <!-- PERMANENT ADDRESS -->
 
-          <!-- Education -->
-          <div id="education" class="tab-content hidden">
-            <h2 class="text-xl font-semibold mb-4 text-blue-400">Education</h2>
-            <div class="space-y-4">
-              <!-- Academic history  -->
-              <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">           
-                <h3 class="font-medium text-blue-400 col-span-full">Academic history:</h3>
-                <div>
-                  <p class="text-gray-500 text-sm">Institution:</p>
-                  <p>Delhi Technical University</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Level of Study:</p>
-                  <p>Post Graduation</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Course:</p>
-                  <p>Bachelors of Computer Science</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Start date:</p>
-                  <p>01/01/2000</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">End date:</p>
-                  <p>12/04/2006</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Study Mode:</p>
-                  <p>Full Time</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Grading Score:</p>
-                  <p>CGPA</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Country:</p>
-                  <p>India</p>
-                </div>
-              </div>
-              <!-- Academic Interests -->
-              <div class="grid space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
-                <h3 class="font-medium text-blue-400 col-span-full">Academic Interests:</h3>              
-                <div>
-                  <p class="text-gray-500 text-sm">Level of Study:</p>
-                  <p>Undergraduate</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Discipline:</p>
-                  <p>Spanish</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Programme:</p>
-                  <p>SAT</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Start Date:</p>
-                  <p>10/10/2010</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Location:</p>
-                  <p>India</p>
-                </div>
-              
-              </div>  
-              <!-- Standardised Exams -->
-              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl ">
-                <h3 class="font-medium text-blue-400 col-span-full">Standardised Exams:</h3>
-                <div>
-                  <p class="text-gray-500 text-sm">Have you appeared for any English language test in the last two years?</p>
-                  <p>Yes</p>
-                </div>
-                <div>
-                  <p class="text-gray-500 text-sm">Have you appeared for any other test (Example GRE, GMAT and SAT)?</p>
-                  <p>Yes</p>
-                </div>
-                
-              </div>
-            </div>
-          </div>
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden mb-8">
 
-          <!-- Travel & Immigration -->
-          <div id="travel&immigration" class="tab-content hidden">
-            <h2 class="text-xl font-semibold mb-4 text-blue-400">Travel & Immigration</h2>
-            <div class="space-y-4">
-              <!-- Travel history  -->
-              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl ">           
-                <h3 class="font-medium text-blue-400 col-span-full">Travel history:</h3>
-                <div>
-                  <p class="text-gray-500 text-sm">Has this student applied for permission to remain in any of the following countries in the past ten years?</p>
-                  <p>Yes</p>
-                </div>
-                
-              </div>
-              <!-- Immigration history -->
-              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl">
-                <h3 class="font-medium text-blue-400 col-span-full">Immigration history:</h3>              
-                
-                <div>
-                  <p class="text-gray-500 text-sm">Does this student need a visa to stay in any of the following countries? Please tick all that apply?</p>
-                  <p>No</p>
-                </div>
-                
-                
-              </div>  
-              <!-- Visa rejection -->
-              <div class="space-y-4  shadow-md bg-slate-100 px-4 py-6 rounded-xl ">
-                <h3 class="font-medium text-blue-400 col-span-full">Visa rejection:</h3>                
-                <div>
-                  <p class="text-gray-500 text-sm">Has this student ever been refused a visa to any country?</p>
-                  <p>Yes</p>
-                </div>
-                
-              </div>
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Permanent Address
+                </h3>
+
+                <table class="w-full border-collapse">
+
+                    <tbody>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                Address Line 1
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Sector-3, Near Indian Oil Station
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Address Line 2
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Bareilly, Uttar Pradesh
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Post Code
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                123456
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                State
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Uttar Pradesh
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                City
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Bareilly
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Country
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                India
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
             </div>
 
-          </div>
+            <!-- CURRENT ADDRESS -->
 
-          <!-- Referee Details -->
-          <div id="referee" class="tab-content hidden">
-            <h2 class="text-xl font-semibold mb-4 text-blue-400">Referee Details</h2>
-            
-            <div class="grid space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
-              <div>
-                <p class="text-gray-500 text-sm">Referee Name:</p>
-                <p>SampleData</p>
-              </div>
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden mb-8">
 
-              <div>
-                <p class="text-gray-500 text-sm">Position:</p>
-                <p>SampleData</p>
-              </div>
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Current Address
+                </h3>
 
-              <div>
-                <p class="text-gray-500 text-sm">Referee email:</p>
-                <p>SampleData</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Referee Phone:</p>
-                <p>SampleData@email.com</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Relationship with Referee:</p>
-                <p>SampleData</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">How long have you known the applicant?</p>
-                <p>SampleData</p>
-              </div>
+                <table class="w-full border-collapse">
 
-              <div>
-                <p class="text-gray-500 text-sm">Institution name:</p>
-                <p>SampleData</p>
-              </div>
+                    <tbody>
 
-              <div>
-                <p class="text-gray-500 text-sm">Institution address:/p>
-                <p>SampleData</p>
-              </div>           
-                           
-            </div>
-            
-          </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                Address Line 1
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Sector-3, Near Indian Oil Station
+                            </td>
+                        </tr>
 
-          <!-- Work Details -->
-          <div id="work" class="tab-content hidden">
-            <h2 class="text-xl font-semibold mb-4 text-blue-400">Work Details</h2>
-            
-            <div class="grid space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  sm:grid-cols-[repeat(auto-fit,minmax(13.25rem,1fr))] gap-4">
-              <div>
-                <p class="text-gray-500 text-sm">Job Title:</p>
-                <p>SampleData</p>
-              </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Address Line 2
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Bareilly, Uttar Pradesh
+                            </td>
+                        </tr>
 
-              <div>
-                <p class="text-gray-500 text-sm">Organisation:</p>
-                <p>SampleData</p>
-              </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Post Code
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                123456
+                            </td>
+                        </tr>
 
-              <div>
-                <p class="text-gray-500 text-sm">Organisation Address:</p>
-                <p>SampleData</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Organisation Phone:</p>
-                <p>SampleData@email.com</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">Start date:</p>
-                <p>SampleData</p>
-              </div>
-              
-              <div>
-                <p class="text-gray-500 text-sm">End date:</p>
-                <p>SampleData</p>
-              </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                State
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Uttar Pradesh
+                            </td>
+                        </tr>
 
-              <div>
-                <p class="text-gray-500 text-sm">Institution name:</p>
-                <p>SampleData</p>
-              </div>
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                City
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Bareilly
+                            </td>
+                        </tr>
 
-              <div>
-                <p class="text-gray-500 text-sm">Institution address:/p>
-                <p>SampleData</p>
-              </div>           
-                           
+                        <tr>
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Country
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                India
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
             </div>
 
-          </div>
+            <!-- EMERGENCY CONTACT -->
 
-          <!-- Documents -->
-          <div id="documents" class="tab-content hidden">
-            <h2 class="text-xl font-semibold mb-4 text-blue-400">Documents</h2>
-              <div class="space-y-4 shadow-md  bg-slate-100 px-4 py-6 rounded-xl  max-w-300">
-                <h3 class="col-span-full">Uploaded documents:</h3>
-                <div class="bg-red-300 w-full flex justify-between items-center p-1 md:px-4 md:py-2 text-sm md:text-md">
-                  <p>Document Name:</p>
-                  <p>Document Type:</p>
-                  <p>Document Number:</p>
-                  <button>Action</button>
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden">
+
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Emergency Contact
+                </h3>
+
+                <table class="w-full border-collapse">
+
+                    <tbody>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                Contact Name
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Brandan Epelbaum
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Phone
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                9876543210
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Email
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                fakemail@email.com
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Relationship
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Father
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+        <!-- Passport Details -->
+        <div id="passport" class="tab-content hidden">
+
+            <h2 class="text-2xl font-semibold text-blue-700 mb-6">
+                Passport Details
+            </h2>
+
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden">
+
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Passport Information
+                </h3>
+
+                <table class="w-full border-collapse">
+
+                    <tbody>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                Passport Number
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                1234567890
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Passport Type
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Official
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Issue Date
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                03/03/2009
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Expiry Date
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                01/01/2020
+                            </td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Issuing Authority
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                Ministry of External Affairs, Republic of India
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Country of Issue
+                            </th>
+                            <td class="bg-white px-5 py-3">
+                                India
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+
+        <!-- Education -->
+        <div id="education" class="tab-content hidden">
+
+            <h2 class="text-2xl font-semibold text-blue-700 mb-6">
+                Education
+            </h2>
+
+            <!-- Academic History -->
+
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden mb-8">
+
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Academic History
+                </h3>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full">
+
+                        <thead class="bg-gray-200">
+
+                            <tr>
+
+                                <th class="px-4 py-3 text-left">Institution</th>
+
+                                <th class="px-4 py-3 text-left">Level</th>
+
+                                <th class="px-4 py-3 text-left">Course</th>
+
+                                <th class="px-4 py-3 text-left">Study Mode</th>
+
+                                <th class="px-4 py-3 text-left">Start</th>
+
+                                <th class="px-4 py-3 text-left">End</th>
+
+                                <th class="px-4 py-3 text-left">Grade</th>
+
+                                <th class="px-4 py-3 text-left">Country</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="border-b bg-white">
+
+                                <td class="px-4 py-3">
+                                    Delhi Technical University
+                                </td>
+
+                                <td class="px-4 py-3">
+                                    Post Graduation
+                                </td>
+
+                                <td class="px-4 py-3">
+                                    Bachelor of Computer Science
+                                </td>
+
+                                <td class="px-4 py-3">
+                                    Full Time
+                                </td>
+
+                                <td class="px-4 py-3">
+                                    01/01/2000
+                                </td>
+
+                                <td class="px-4 py-3">
+                                    12/04/2006
+                                </td>
+
+                                <td class="px-4 py-3">
+                                    CGPA
+                                </td>
+
+                                <td class="px-4 py-3">
+                                    India
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
                 </div>
-              </div>
-          </div>
-            
+
+            </div>
+
+            <!-- Academic Interests -->
+
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden mb-8">
+
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Academic Interests
+                </h3>
+
+                <table class="w-full border-collapse">
+
+                    <tbody>
+
+                        <tr class="border-b">
+
+                            <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                Level of Study
+                            </th>
+
+                            <td class="bg-white px-5 py-3">
+                                Undergraduate
+                            </td>
+
+                        </tr>
+
+                        <tr class="border-b">
+
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Discipline
+                            </th>
+
+                            <td class="bg-white px-5 py-3">
+                                Spanish
+                            </td>
+
+                        </tr>
+
+                        <tr class="border-b">
+
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Programme
+                            </th>
+
+                            <td class="bg-white px-5 py-3">
+                                SAT
+                            </td>
+
+                        </tr>
+
+                        <tr class="border-b">
+
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Preferred Start Date
+                            </th>
+
+                            <td class="bg-white px-5 py-3">
+                                10/10/2010
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                Preferred Location
+                            </th>
+
+                            <td class="bg-white px-5 py-3">
+                                India
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <!-- Standardised Exams -->
+
+            <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden">
+
+                <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                    Standardised Exams
+                </h3>
+
+                <table class="w-full border-collapse">
+
+                    <tbody>
+
+                        <tr class="border-b">
+
+                            <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                English Language Test
+                            </th>
+
+                            <td class="bg-white px-5 py-3">
+                                Yes
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <th class="bg-gray-100 px-5 py-3 text-left">
+                                GRE / GMAT / SAT
+                            </th>
+
+                            <td class="bg-white px-5 py-3">
+                                Yes
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+          
+        <!-- ===================================================== -->
+<!-- Travel & Immigration -->
+<!-- ===================================================== -->
+
+<div id="travel&immigration" class="tab-content hidden">
+
+    <h2 class="text-2xl font-semibold text-blue-700 mb-6">
+        Travel & Immigration
+    </h2>
+
+    <!-- Travel History -->
+
+    <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden mb-8">
+
+        <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+            Travel History
+        </h3>
+
+        <table class="w-full">
+
+            <tbody>
+
+                <tr>
+
+                    <th class="bg-gray-100 w-96 px-5 py-3 text-left">
+                        Has this student applied for permission to remain in any of the following countries in the past ten years?
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        Yes
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Immigration History -->
+
+    <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden mb-8">
+
+        <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+            Immigration History
+        </h3>
+
+        <table class="w-full">
+
+            <tbody>
+
+                <tr>
+
+                    <th class="bg-gray-100 w-96 px-5 py-3 text-left">
+                        Does this student need a visa to stay in any country?
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        No
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <!-- Visa Rejection -->
+
+    <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden">
+
+        <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+            Visa Rejection History
+        </h3>
+
+        <table class="w-full">
+
+            <tbody>
+
+                <tr>
+
+                    <th class="bg-gray-100 w-96 px-5 py-3 text-left">
+                        Has this student ever been refused a visa?
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        Yes
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+            <!-- Referee Details -->
+            <div id="referee" class="tab-content hidden">
+
+                <h2 class="text-2xl font-semibold text-blue-700 mb-6">
+                    Referee Details
+                </h2>
+
+                <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden">
+
+                    <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                        Referee Information
+                    </h3>
+
+                    <table class="w-full border-collapse">
+
+                        <tbody>
+
+                            <tr class="border-b">
+                                <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                                    Referee Name
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    SampleData
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <th class="bg-gray-100 px-5 py-3 text-left">
+                                    Position
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    SampleData
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <th class="bg-gray-100 px-5 py-3 text-left">
+                                    Email
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    SampleData@email.com
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <th class="bg-gray-100 px-5 py-3 text-left">
+                                    Phone
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    9876543210
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <th class="bg-gray-100 px-5 py-3 text-left">
+                                    Relationship
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    Teacher
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <th class="bg-gray-100 px-5 py-3 text-left">
+                                    Known Applicant Since
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    SampleData
+                                </td>
+                            </tr>
+
+                            <tr class="border-b">
+                                <th class="bg-gray-100 px-5 py-3 text-left">
+                                    Institution
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    SampleData
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th class="bg-gray-100 px-5 py-3 text-left">
+                                    Institution Address
+                                </th>
+                                <td class="bg-white px-5 py-3">
+                                    SampleData
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+
+<!-- Work Details -->
+
+<div id="work" class="tab-content hidden">
+    <h2 class="text-2xl font-semibold text-blue-700 mb-6">
+        Work Details
+    </h2>
+
+    <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden">
+
+        <h3 class="bg-blue-700 text-white px-5 py-3 font-semibold">
+            Employment Information
+        </h3>
+
+        <table class="w-full border-collapse">
+
+            <tbody>
+
+                <tr class="border-b">
+
+                    <th class="bg-gray-100 w-72 px-5 py-3 text-left">
+                        Job Title
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        Software Engineer
+                    </td>
+
+                </tr>
+
+                <tr class="border-b">
+
+                    <th class="bg-gray-100 px-5 py-3 text-left">
+                        Organisation
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        SampleData
+                    </td>
+
+                </tr>
+
+                <tr class="border-b">
+
+                    <th class="bg-gray-100 px-5 py-3 text-left">
+                        Organisation Address
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        SampleData
+                    </td>
+
+                </tr>
+
+                <tr class="border-b">
+
+                    <th class="bg-gray-100 px-5 py-3 text-left">
+                        Organisation Phone
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        9999999999
+                    </td>
+
+                </tr>
+
+                <tr class="border-b">
+
+                    <th class="bg-gray-100 px-5 py-3 text-left">
+                        Start Date
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        01/01/2022
+                    </td>
+
+                </tr>
+
+                <tr class="border-b">
+
+                    <th class="bg-gray-100 px-5 py-3 text-left">
+                        End Date
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        Present
+                    </td>
+
+                </tr>
+
+                <tr class="border-b">
+
+                    <th class="bg-gray-100 px-5 py-3 text-left">
+                        Supervisor
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        SampleData
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <th class="bg-gray-100 px-5 py-3 text-left">
+                        Supervisor Contact
+                    </th>
+
+                    <td class="bg-white px-5 py-3">
+                        supervisor@email.com
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+            <!-- Documents -->
+            <div id="documents" class="tab-content hidden">
+
+                <h2 class="text-2xl font-semibold text-blue-700 mb-6">
+                    Documents
+                </h2>
+
+                <div class="bg-slate-100 rounded-xl shadow-md overflow-hidden">
+
+                    <!-- Header -->
+                    <div class="bg-blue-700 text-white px-5 py-3 font-semibold">
+                        Uploaded Documents
+                    </div>
+
+                    <!-- Responsive Table -->
+                    <div class="overflow-x-auto">
+
+                        <table class="min-w-full">
+
+                            <thead class="bg-gray-200">
+
+                                <tr>
+
+                                    <th class="px-5 py-3 text-left">#</th>
+
+                                    <th class="px-5 py-3 text-left">
+                                        Document Name
+                                    </th>
+
+                                    <th class="px-5 py-3 text-left">
+                                        Document Type
+                                    </th>
+
+                                    <th class="px-5 py-3 text-left">
+                                        Document Number
+                                    </th>
+
+                                    <th class="px-5 py-3 text-left">
+                                        Uploaded On
+                                    </th>
+
+                                    <th class="px-5 py-3 text-left">
+                                        Status
+                                    </th>
+
+                                    <th class="px-5 py-3 text-center">
+                                        Actions
+                                    </th>
+
+                                </tr>
+
+                            </thead>
+
+                            <tbody>
+
+                                <tr class="border-b bg-white hover:bg-gray-50">
+
+                                    <td class="px-5 py-3">
+                                        1
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        Passport
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        PDF
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        A123456789
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        20/05/2025
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-medium">
+                                            Verified
+                                        </span>
+                                    </td>
+
+                                    <td class="px-5 py-3">
+
+                                        <div class="flex justify-center gap-3">
+
+                                            <button
+                                                class="bg-blue-500 hover:bg-blue-700 text-white px-3 py-1 rounded-lg text-sm">
+                                                <i class="ri-eye-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-green-500 hover:bg-green-600 text-white px-3 py-1 rounded-lg text-sm">
+                                                <i class="ri-download-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-amber-500 hover:bg-amber-600 text-white px-3 py-1 rounded-lg text-sm">
+                                                <i class="ri-edit-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded-lg text-sm">
+                                                <i class="ri-delete-bin-line"></i>
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+                                <tr class="border-b bg-white hover:bg-gray-50">
+
+                                    <td class="px-5 py-3">
+                                        2
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        IELTS Result
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        PDF
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        IELTS-123456
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        22/05/2025
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-medium">
+                                            Pending
+                                        </span>
+                                    </td>
+
+                                    <td class="px-5 py-3">
+
+                                        <div class="flex justify-center gap-3">
+
+                                            <button
+                                                class="bg-blue-500 hover:bg-blue-700 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-eye-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-green-500 hover:bg-green-600 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-download-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-amber-500 hover:bg-amber-600 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-edit-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-delete-bin-line"></i>
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+                                <tr class="bg-white hover:bg-gray-50">
+
+                                    <td class="px-5 py-3">
+                                        3
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        Degree Certificate
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        PDF
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        DEG-987654
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        24/05/2025
+                                    </td>
+
+                                    <td class="px-5 py-3">
+                                        <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs font-medium">
+                                            Rejected
+                                        </span>
+                                    </td>
+
+                                    <td class="px-5 py-3">
+
+                                        <div class="flex justify-center gap-3">
+
+                                            <button
+                                                class="bg-blue-500 hover:bg-blue-700 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-eye-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-green-500 hover:bg-green-600 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-download-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-amber-500 hover:bg-amber-600 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-edit-line"></i>
+                                            </button>
+
+                                            <button
+                                                class="bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded-lg">
+                                                <i class="ri-delete-bin-line"></i>
+                                            </button>
+
+                                        </div>
+
+                                    </td>
+
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
 
         </div>
       </main>
